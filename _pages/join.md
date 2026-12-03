@@ -11,11 +11,11 @@ See below for information on [open opportunities](#open-opportunities) in the gr
 
 Ideal candidates will have experience in data science (e.g. machine learning, statistics, Bayesian methods, inverse problems), plasma science (e.g. space physics, fusion, astrophysics), or natural science and engineering (e.g. aerospace engineering, electrical and computer engineering, planetary science). This is not a restrictive list as I often support students who are motivated to pursue a change in their careers.
 
-Please see below for the current status regarding [graduate](#graduate-students), [undergraduate](#undergraduate-students), and [post-docs and visitors](#post-doctoral-and-visitor-funding-opportunities) (updated October 20, 2026). 
+Please see below for the current status regarding [graduate](#graduate-students), [undergraduate](#undergraduate-students), and [post-docs and visitors](#post-doctoral-and-visitor-funding-opportunities) (updated December 3, 2026). 
 
 ### Graduate Students 
 
-Graduate student positions are open for Fall 2027 entry in [Physics](https://www.ualberta.ca/en/physics/index.html), [ECE](https://www.ualberta.ca/en/engineering/electrical-computer-engineering/index.html), and [CS](https://www.ualberta.ca/en/computing-science/index.html). 
+Graduate student positions are open for Fall 2027 entry in [Physics](https://www.ualberta.ca/en/physics/index.html), [ECE](https://www.ualberta.ca/en/engineering/electrical-computer-engineering/index.html), and [CS](https://www.ualberta.ca/en/computing-science/index.html). Candidates applying after December 1 will be considered only if space permits.
 
 Interested candidates should apply via the directions below depending on the project of interest.
 
