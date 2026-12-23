@@ -43,6 +43,8 @@ James Short (Research Software Developer)
 
 Kelly Hayes (BSc Hons Astrophys)
 
+Nikka Pakhomova Rangel (BSc Hons Astrophys)
+
 ## Collaborators and Guest Scholars
 
 As an interdisciplinary group ARG values and pursues collaborations with other research groups at the U of A and externally. Below are scholars and collaborators who participate in ARG via shared research interests.
